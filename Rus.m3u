@@ -1080,8 +1080,8 @@ https://stream8.cinerama.uz/1031/index.m3u8
 https://stream8.cinerama.uz/1427/index.m3u8
 #EXTINF:-1 tvg-id="pervy-vegetariansky" tvg-logo="https://iptvx.one/picons/pervy-vegetariansky.png" group-title="Досуг",Первый вегетарианский
 
-#EXTINF:-1 tvg-id="world-fashion-channel" tvg-logo="https://iptvx.one/picons/world-fashion-channel.png" group-title="Досуг",World Fashion Channel
-
+#EXTINF:-1 tvg-id="fashion-tv" tvg-logo="https://epg.iptvx.one/picons/fashion-tv.png" group-title="Досуг",Fashiontv Russia HD
+http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 
 
 
